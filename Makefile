@@ -28,7 +28,7 @@ $(BIN): $(LIB_OBJS) $(MAIN_OBJ)
 $(TEST_BIN): $(LIB_OBJS) $(TEST_OBJ)
 	$(CXX) $(CXXFLAGS) $^ -o $@
 
-test: $(TEST_BIN)
+test: $(BIN) $(TEST_BIN)
 	./$(TEST_BIN)
 
 clean:
