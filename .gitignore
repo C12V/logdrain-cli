@@ -1,0 +1,9 @@
+build/
+*.o
+*.out
+*.db
+logdrain
+test_logdrain
+__pycache__/
+*.pyc
+.DS_Store
